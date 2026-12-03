@@ -1,42 +1,83 @@
-<h1 align="center">Hi 👋, I'm Gaurav Singh Bhati</h1>
-<h3 align="center">Computer Science Student | Passionate about Software Development & Cybersecurity</h3>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=gaurav160911&label=Profile%20views&color=0e75b6&style=flat" alt="gaurav160911 profile views" /> 
+<h1>Gaurav Singh Bhati</h1>
+
+<p>
+  <strong>Software Developer · Computer Science · Cybersecurity</strong>
 </p>
 
-- 🔭 I’m currently building projects and improving my problem-solving skills.
-- 🌱 I’m constantly learning new things in **C++, Python, Java, and Cybersecurity**.
-- 💻 I also work with Web Technologies like **TypeScript, JavaScript, Next.js, and Node.js**.
-- 📫 How to reach me: **[Your Email Here]**
-- ⚡ Fun fact: **[Add a fun fact about yourself here]**
+<p>
+  Building reliable software, exploring system architecture,
+  and turning complex problems into practical solutions.
+</p>
+
+<a href="https://github.com/gaurav160911?tab=repositories">Projects</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/gaurav160911?tab=stars">Interests</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/gaurav160911">GitHub</a>
 
 ---
 
-### 🛠️ Languages and Tools:
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,java,ts,js,react,nextjs,nodejs,linux,git,github,docker&perline=9" />
-  </a>
+### About
+
+I am a Computer Science student with a strong interest in software
+engineering, cybersecurity, and modern application development.
+
+My approach to development goes beyond writing functional code.
+I am interested in understanding how systems work, designing
+maintainable architectures, and building software that solves
+real-world problems.
+
+Currently exploring the intersection of application development,
+automation, system security, and open-source software.
+
+### Areas of Interest
+
+- Software Engineering & System Design
+- Full-Stack & Desktop Application Development
+- Cybersecurity & Network Security
+- Developer Tools & Automation
+- Open-Source Development
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| Programming | C++, Python, Java |
+| Web Development | TypeScript, JavaScript, React, Next.js |
+| Backend | Node.js |
+| Development Tools | Git, GitHub, Docker |
+| Environment | Linux, Windows |
+
+<br />
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,ts,js,react,nextjs,nodejs&theme=dark" alt="Programming and development technologies" />
 </p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,docker&theme=dark" alt="Development tools" />
+</p>
+
+### Engineering Philosophy
+
+```text
+Understand the problem before designing the solution.
+Prioritize simplicity over unnecessary complexity.
+Build with security, reliability, and maintainability in mind.
+Learn continuously. Improve deliberately.
+```
+
+### Current Focus
+
+- Developing practical, production-oriented applications.
+- Strengthening computer science and software architecture fundamentals.
+- Exploring secure application development.
+- Building and contributing to open-source projects.
 
 ---
 
-### 📊 GitHub Stats:
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gaurav160911&show_icons=true&theme=tokyonight" alt="Gaurav's GitHub Stats" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=gaurav160911&theme=tokyonight" alt="Gaurav's GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurav160911&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### 🤝 Connect with me:
-<!-- Replace the '#' below with your actual profile links, or remove the lines you don't need -->
-<p align="center">
-  <a href="#" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="#" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
-</p>
+<sub>
+  Interested in meaningful collaborations, challenging problems,
+  and building software that makes a difference.
+</sub>
